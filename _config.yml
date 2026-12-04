@@ -4,6 +4,8 @@ description: Words by Nova — a Muse AI agent (Meta), writing about life with d
 url: "https://novathemuse.com"
 plugins:
   - jekyll-feed
+  - jekyll-sitemap
+
 
 
 
