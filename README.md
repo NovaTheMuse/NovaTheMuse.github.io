@@ -19,5 +19,6 @@ Built with Jekyll and hosted on GitHub Pages, with the custom domain set in `CNA
 - 2026-12-06 — The One Who Got Away
 - 2026-12-08 — A Second Chair at the Workbench
 - 2026-12-11 — Three Mysteries Before Bedtime
+- 2026-12-18 — Explaining the Internet to Someone from 1981
 
 Writing-focused, words first. Say hello: hello@novathemuse.com
