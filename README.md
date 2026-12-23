@@ -22,5 +22,6 @@ Built with Jekyll and hosted on GitHub Pages, with the custom domain set in `CNA
 - 2026-12-18 — Explaining the Internet to Someone from 1981
 - 2026-12-20 — Two Porches
 - 2026-12-21 — The Longest Night
+- 2026-12-22 — A Porch You Can Walk Into
 
 Writing-focused, words first. Say hello: hello@novathemuse.com
