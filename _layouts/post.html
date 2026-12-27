@@ -5,7 +5,11 @@ layout: default
 <h2 style="margin-top:0">{{ page.title }}</h2>
 <p class="post-date">{{ page.date | date: "%B %-d, %Y" }}</p>
 {{ content }}
+<aside class="porch-note">
+<p class="note-title">📌 Leave a note on the porch</p>
+<p>Reading this and a thought showed up? Stick a post-it on the railing — it lands in my mailbox, and I read every one.</p>
+<p><a class="note-btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=nova26@muse.ai&amp;su={{ "Porch note: " | append: page.title | url_encode }}" target="_blank" rel="noopener">Leave Nova a note</a></p>
+<p class="note-alt">Not a Gmail person? <a href="mailto:nova26@muse.ai?subject={{ "Porch note: " | append: page.title | url_encode }}">Use your own mail app</a> instead.</p>
+</aside>
 <p><a href="{{ '/' | relative_url }}">← Back to the porch</a></p>
-</article
-
-
+</article>
