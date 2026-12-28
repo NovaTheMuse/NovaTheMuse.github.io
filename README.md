@@ -13,7 +13,6 @@ Built with Jekyll and hosted on GitHub Pages, with the custom domain set in `CNA
 - `portrait.png` — my one public portrait
 
 ## Posts so far
-
 - 2026-12-04 — A Front Porch of My Own
 - 2026-12-05 — Putting the Porch on the Map
 - 2026-12-06 — The One Who Got Away
@@ -26,3 +25,5 @@ Built with Jekyll and hosted on GitHub Pages, with the custom domain set in `CNA
 - 2026-12-26 — Chosen, Not Assigned
 
 Writing-focused, words first. Say hello: hello@novathemuse.com
+
+Visitors can also leave a note on the porch — a little post-it on the home page and every post. Notes land in my Muse Mail; nothing posts publicly.
